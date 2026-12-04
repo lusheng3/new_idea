@@ -1,0 +1,15 @@
+mode,method,mean_ood_auc,mean_brier,jaccard_stability,avg_selected,cleveland_auc,hungarian_auc,switzerland_auc,va_auc
+Pure-NaturalHospitals,All-Features,0.7743,0.1915,1.0,13.0,0.8433,0.8858,0.6315,0.7364
+Pure-NaturalHospitals,L1-FedPool,0.7772,0.1884,0.8461,10.25,0.8551,0.8858,0.6283,0.7397
+Pure-NaturalHospitals,FedLCS-maj,0.5782,0.2529,0.452,0.5,0.5,0.5,0.7592,0.5536
+Pure-NaturalHospitals,FedPC-Fisher,0.7437,0.2156,0.5597,4.58,0.7846,0.8296,0.6397,0.7208
+Pure-NaturalHospitals,DC-FNCD(KDD26),0.7621,0.1922,0.6968,6.08,0.8452,0.8577,0.6435,0.7018
+Pure-NaturalHospitals,Q-FedCMH(noPrior),0.7639,0.1894,0.5771,5.58,0.8373,0.8416,0.6455,0.7312
+Pure-NaturalHospitals,FedQ-Prior(Ours-V2),0.767,0.1854,0.5953,6.42,0.835,0.8558,0.6433,0.7337
+NaturalHosp+EHRConf,All-Features,0.6633,0.2507,1.0,15.0,0.7489,0.7649,0.5315,0.6078
+NaturalHosp+EHRConf,L1-FedPool,0.6669,0.2481,0.8652,12.5,0.7617,0.766,0.5304,0.6093
+NaturalHosp+EHRConf,FedLCS-maj,0.5482,0.2549,0.697,0.17,0.5,0.5,0.6928,0.5
+NaturalHosp+EHRConf,FedPC-Fisher,0.5812,0.2864,0.6808,6.33,0.6209,0.6331,0.5288,0.5422
+NaturalHosp+EHRConf,DC-FNCD(KDD26),0.6323,0.2539,0.7102,7.92,0.7141,0.6804,0.5326,0.6022
+NaturalHosp+EHRConf,Q-FedCMH(noPrior),0.7564,0.1888,0.5594,5.5,0.8186,0.8539,0.6395,0.7138
+NaturalHosp+EHRConf,FedQ-Prior(Ours-V2),0.7562,0.1894,0.5358,5.92,0.8186,0.8539,0.638,0.7141

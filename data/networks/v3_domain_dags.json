@@ -1,0 +1,446 @@
+{
+  "sepsis_aki_18": {
+    "parents": {
+      "Elderly": [],
+      "DiabetesMellitus": [],
+      "ChronicKidneyDis": [
+        "Elderly",
+        "DiabetesMellitus"
+      ],
+      "InfectionLoad": [],
+      "SystemicInflamm": [
+        "InfectionLoad",
+        "Elderly"
+      ],
+      "CapillaryLeak": [
+        "SystemicInflamm",
+        "DiabetesMellitus"
+      ],
+      "IntravascDepletion": [
+        "CapillaryLeak",
+        "InfectionLoad"
+      ],
+      "VasopressorDose": [
+        "SystemicInflamm",
+        "IntravascDepletion"
+      ],
+      "MeanArterialPress": [
+        "IntravascDepletion",
+        "SystemicInflamm",
+        "VasopressorDose"
+      ],
+      "NephrotoxicAbx": [
+        "InfectionLoad"
+      ],
+      "RenalHypoperfusion": [
+        "MeanArterialPress",
+        "ChronicKidneyDis"
+      ],
+      "TubularInjury": [
+        "RenalHypoperfusion",
+        "NephrotoxicAbx",
+        "SystemicInflamm"
+      ],
+      "FluidOverload": [
+        "CapillaryLeak",
+        "TubularInjury"
+      ],
+      "Hyperkalemia": [
+        "TubularInjury",
+        "ChronicKidneyDis"
+      ],
+      "SerumCreatinine": [
+        "TubularInjury",
+        "ChronicKidneyDis"
+      ],
+      "Oliguria": [
+        "RenalHypoperfusion",
+        "TubularInjury"
+      ],
+      "PulmonaryEdema": [
+        "FluidOverload",
+        "CapillaryLeak"
+      ],
+      "DialysisNeed": [
+        "SerumCreatinine",
+        "Oliguria",
+        "Hyperkalemia",
+        "FluidOverload"
+      ]
+    },
+    "descriptions": {
+      "Elderly": "patient age above 70 years",
+      "DiabetesMellitus": "history of type 2 diabetes mellitus",
+      "ChronicKidneyDis": "baseline reduced glomerular filtration rate",
+      "InfectionLoad": "bacterial virulence and primary infection burden",
+      "SystemicInflamm": "systemic inflammatory cytokine elevation",
+      "CapillaryLeak": "microvascular endothelial fluid leakage",
+      "IntravascDepletion": "effective arterial blood volume deficit",
+      "VasopressorDose": "norepinephrine infusion rate",
+      "MeanArterialPress": "mean arterial blood pressure",
+      "NephrotoxicAbx": "administration of vancomycin or aminoglycoside antibiotics",
+      "RenalHypoperfusion": "decreased renal cortical blood perfusion",
+      "TubularInjury": "acute renal tubular epithelial cell necrosis",
+      "FluidOverload": "cumulative positive fluid balance",
+      "Hyperkalemia": "elevated serum potassium concentration",
+      "SerumCreatinine": "elevated serum creatinine level",
+      "Oliguria": "low hourly urine volume",
+      "PulmonaryEdema": "extravascular alveolar lung fluid",
+      "DialysisNeed": "initiation of renal replacement dialysis"
+    }
+  },
+  "sme_credit_18": {
+    "parents": {
+      "MacroDownturn": [],
+      "InterestRateHike": [
+        "MacroDownturn"
+      ],
+      "SectorVolatility": [
+        "MacroDownturn"
+      ],
+      "FounderExp": [],
+      "CustomerConc": [],
+      "InternalControl": [
+        "FounderExp"
+      ],
+      "RevenueDrop": [
+        "MacroDownturn",
+        "SectorVolatility",
+        "CustomerConc"
+      ],
+      "ReceivableDelay": [
+        "MacroDownturn",
+        "CustomerConc",
+        "InternalControl"
+      ],
+      "FinancingCost": [
+        "InterestRateHike",
+        "ShortTermDebt"
+      ],
+      "OperatingCashflow": [
+        "RevenueDrop",
+        "ReceivableDelay",
+        "InternalControl"
+      ],
+      "ShortTermDebt": [
+        "InternalControl",
+        "OperatingCashflow"
+      ],
+      "CollateralVal": [
+        "MacroDownturn",
+        "InterestRateHike"
+      ],
+      "TaxArrears": [
+        "OperatingCashflow",
+        "InternalControl"
+      ],
+      "PayrollDelay": [
+        "OperatingCashflow",
+        "ShortTermDebt"
+      ],
+      "CreditUtilRate": [
+        "ShortTermDebt",
+        "OperatingCashflow",
+        "FinancingCost"
+      ],
+      "ExternalLawsuit": [
+        "ReceivableDelay",
+        "ShortTermDebt",
+        "TaxArrears"
+      ],
+      "LoanDefault": [
+        "OperatingCashflow",
+        "ShortTermDebt",
+        "FinancingCost",
+        "CollateralVal"
+      ],
+      "LossGivenDefault": [
+        "LoanDefault",
+        "CollateralVal",
+        "ExternalLawsuit"
+      ]
+    },
+    "descriptions": {
+      "MacroDownturn": "regional GDP growth contraction",
+      "InterestRateHike": "central bank benchmark lending rate increase",
+      "SectorVolatility": "demand fluctuation in firm industry",
+      "FounderExp": "management tenure of firm founder",
+      "CustomerConc": "revenue share from top three buyers",
+      "InternalControl": "accounting governance and audit rigor",
+      "RevenueDrop": "annual operating sales decline",
+      "ReceivableDelay": "average accounts receivable collection days",
+      "FinancingCost": "annualized interest expense burden",
+      "OperatingCashflow": "net operating cash inflow",
+      "ShortTermDebt": "ratio of short-term debt to working capital",
+      "CollateralVal": "market appraisal value of pledged collateral",
+      "TaxArrears": "overdue corporate tax obligations",
+      "PayrollDelay": "delayed employee salary payment",
+      "CreditUtilRate": "revolving credit line utilization ratio",
+      "ExternalLawsuit": "supplier or creditor commercial litigation",
+      "LoanDefault": "90-day delinquency on bank loan",
+      "LossGivenDefault": "net unrecovered lender loss after default"
+    }
+  },
+  "smartgrid_fault_18": {
+    "parents": {
+      "AmbientTemp": [],
+      "StormSeverity": [],
+      "EquipAge": [],
+      "PeakDemand": [
+        "AmbientTemp"
+      ],
+      "MaintQuality": [],
+      "LineLoading": [
+        "PeakDemand",
+        "StormSeverity"
+      ],
+      "InsulationWear": [
+        "EquipAge",
+        "MaintQuality",
+        "AmbientTemp"
+      ],
+      "TreeContact": [
+        "StormSeverity",
+        "MaintQuality"
+      ],
+      "TransformerHeat": [
+        "LineLoading",
+        "AmbientTemp",
+        "InsulationWear"
+      ],
+      "PartialDischarge": [
+        "InsulationWear",
+        "TransformerHeat"
+      ],
+      "ShortCircuit": [
+        "TreeContact",
+        "PartialDischarge",
+        "LineLoading"
+      ],
+      "VoltageSag": [
+        "ShortCircuit",
+        "LineLoading"
+      ],
+      "HarmonicDistort": [
+        "TransformerHeat",
+        "LineLoading"
+      ],
+      "RelayTrip": [
+        "ShortCircuit",
+        "VoltageSag"
+      ],
+      "BackupGenStart": [
+        "RelayTrip",
+        "VoltageSag"
+      ],
+      "FeederOutage": [
+        "RelayTrip",
+        "BackupGenStart"
+      ],
+      "EquipmentDamage": [
+        "ShortCircuit",
+        "TransformerHeat",
+        "RelayTrip"
+      ],
+      "RepairDuration": [
+        "EquipmentDamage",
+        "StormSeverity",
+        "FeederOutage"
+      ]
+    },
+    "descriptions": {
+      "AmbientTemp": "outdoor ambient air temperature",
+      "StormSeverity": "wind gust and lightning storm intensity",
+      "EquipAge": "service age of substation transformer and cable",
+      "PeakDemand": "regional electrical load demand",
+      "MaintQuality": "preventive maintenance inspection score",
+      "LineLoading": "percentage of rated thermal feeder current",
+      "InsulationWear": "dielectric insulation degradation level",
+      "TreeContact": "vegetation contact with overhead conductor",
+      "TransformerHeat": "transformer winding hot-spot temperature",
+      "PartialDischarge": "high-frequency electrical micro-discharge activity",
+      "ShortCircuit": "phase-to-ground or phase-to-phase fault current",
+      "VoltageSag": "transient bus voltage magnitude dip",
+      "HarmonicDistort": "total harmonic waveform distortion",
+      "RelayTrip": "protective circuit breaker relay activation",
+      "BackupGenStart": "automatic startup of standby microgrid generator",
+      "FeederOutage": "customer power supply interruption event",
+      "EquipmentDamage": "permanent hardware failure of grid component",
+      "RepairDuration": "hours required to restore power service"
+    }
+  },
+  "obfuscated_child_v3": {
+    "BirthAsphyxia": {
+      "code": "X17",
+      "desc": "perinatal low oxygen event during delivery"
+    },
+    "Disease": {
+      "code": "X04",
+      "desc": "pediatric structural cardiovascular condition type"
+    },
+    "Age": {
+      "code": "X12",
+      "desc": "patient chronological age at hospital visit"
+    },
+    "LVH": {
+      "code": "X09",
+      "desc": "thickening of left cardiac ventricular muscle wall"
+    },
+    "DuctFlow": {
+      "code": "X15",
+      "desc": "blood flow direction across fetal-to-neonatal vascular channel"
+    },
+    "CardiacMixing": {
+      "code": "X02",
+      "desc": "mixing of venous and arterial blood inside heart chambers"
+    },
+    "LungParench": {
+      "code": "X19",
+      "desc": "pulmonary alveolar tissue condition"
+    },
+    "LungFlow": {
+      "code": "X06",
+      "desc": "pulmonary arterial perfusion rate"
+    },
+    "Sick": {
+      "code": "X20",
+      "desc": "general systemic illness appearance"
+    },
+    "HypDistrib": {
+      "code": "X08",
+      "desc": "regional oxygenation disparity between upper and lower extremities"
+    },
+    "HypoxiaInO2": {
+      "code": "X14",
+      "desc": "systemic blood oxygenation during oxygen supplementation"
+    },
+    "CO2": {
+      "code": "X01",
+      "desc": "blood dissolved carbon dioxide tension"
+    },
+    "ChestXray": {
+      "code": "X11",
+      "desc": "thoracic radiographic visual appearance"
+    },
+    "Grunting": {
+      "code": "X05",
+      "desc": "audible forced expiratory respiratory vocalization"
+    },
+    "LVHreport": {
+      "code": "X18",
+      "desc": "electrocardiogram chart text regarding ventricular wall thickness"
+    },
+    "LowerBodyO2": {
+      "code": "X10",
+      "desc": "oximeter saturation number measured on foot"
+    },
+    "RUQO2": {
+      "code": "X03",
+      "desc": "oximeter saturation number measured on right upper torso"
+    },
+    "CO2Report": {
+      "code": "X16",
+      "desc": "laboratory chart printout of carbon dioxide tension"
+    },
+    "XrayReport": {
+      "code": "X13",
+      "desc": "written clinical note summarizing thoracic imaging"
+    },
+    "GruntingReport": {
+      "code": "X07",
+      "desc": "bedside nursing note documenting respiratory sound"
+    }
+  },
+  "std_descriptions": {
+    "child": {
+      "BirthAsphyxia": "oxygen deficiency at delivery",
+      "Disease": "congenital cardiac anomaly diagnosis category",
+      "Age": "infant age in days at presentation",
+      "LVH": "left ventricular myocardial wall thickening",
+      "DuctFlow": "blood flow pattern across the ductus arteriosus",
+      "CardiacMixing": "mixing between oxygenated and deoxygenated blood inside heart chambers",
+      "LungParench": "alveolar and interstitial lung tissue state",
+      "LungFlow": "pulmonary vascular blood flow volume",
+      "Sick": "systemic clinical illness severity",
+      "HypDistrib": "oxygenation difference between upper and lower body",
+      "HypoxiaInO2": "arterial oxygen saturation under supplemental oxygen",
+      "CO2": "arterial carbon dioxide partial pressure",
+      "ChestXray": "thoracic radiograph image features",
+      "Grunting": "audible expiratory respiratory sound",
+      "LVHreport": "electrocardiogram documentation of left ventricular hypertrophy",
+      "LowerBodyO2": "pulse oximetry reading at lower limb",
+      "RUQO2": "pulse oximetry reading at right upper quadrant",
+      "CO2Report": "blood gas chart entry for carbon dioxide",
+      "XrayReport": "radiology department text summary of chest film",
+      "GruntingReport": "nursing observation note of expiratory sound"
+    },
+    "alarm": {
+      "HISTORY": "recorded history of prior cardiovascular events",
+      "CVP": "central venous blood pressure",
+      "PCWP": "pulmonary capillary wedge pressure",
+      "HYPOVOLEMIA": "reduced circulating blood volume",
+      "LVEDVOLUME": "left ventricular end-diastolic blood volume",
+      "LVFAILURE": "impaired left ventricular systolic contraction",
+      "STROKEVOLUME": "blood volume ejected by heart per beat",
+      "ERRLOWOUTPUT": "sensor measurement error under low cardiac output",
+      "HRBP": "heart rate displayed by arterial blood pressure monitor",
+      "HREKG": "heart rate displayed by electrocardiogram monitor",
+      "ERRCAUTER": "electrocautery electromagnetic interference",
+      "HRSAT": "heart rate displayed by pulse oximeter",
+      "INSUFFANESTH": "inadequate depth of general anesthesia",
+      "ANAPHYLAXIS": "severe acute allergic hypersensitivity reaction",
+      "TPR": "systemic total peripheral vascular resistance",
+      "EXPCO2": "end-tidal expired carbon dioxide concentration",
+      "KINKEDTUBE": "mechanical bending of endotracheal airway tube",
+      "MINVOL": "expired minute respiratory ventilation volume",
+      "FIO2": "inspired oxygen fraction setting",
+      "PVSAT": "pulmonary venous blood oxygen saturation",
+      "SAO2": "systemic arterial blood oxygen saturation",
+      "PAP": "pulmonary arterial blood pressure",
+      "PULMEMBOLUS": "thromboembolic occlusion of pulmonary artery",
+      "SHUNT": "intrapulmonary right-to-left blood shunting",
+      "INTUBATION": "endotracheal tube anatomical placement state",
+      "PRESS": "airway circuit peak pressure reading",
+      "DISCONNECT": "mechanical detachment of breathing circuit",
+      "MINVOLSET": "ventilator target minute volume dial setting",
+      "VENTMACH": "mechanical ventilator output gas flow",
+      "VENTTUBE": "gas flow delivered through breathing tubing",
+      "VENTLUNG": "gas ventilation reaching lung bronchi",
+      "VENTALV": "effective alveolar gas exchange ventilation",
+      "ARTCO2": "arterial blood carbon dioxide tension",
+      "CATECHOL": "circulating plasma catecholamine concentration",
+      "HR": "physiological heart rate in beats per minute",
+      "CO": "cardiac output volume per minute",
+      "BP": "systemic arterial blood pressure"
+    },
+    "insurance": {
+      "GoodStudent": "academic honors status of driver",
+      "Age": "age group of insured driver",
+      "SocioEcon": "household socioeconomic bracket",
+      "RiskAversion": "personal propensity to avoid financial or physical risk",
+      "VehicleYear": "manufacturing model year of vehicle",
+      "ThisCarDam": "physical damage extent to insured vehicle",
+      "RuggedAuto": "structural crashworthiness of vehicle body",
+      "Accident": "occurrence and severity of traffic collision",
+      "MakeModel": "vehicle brand and body class",
+      "DrivQuality": "overall on-road driving competence",
+      "Mileage": "annual distance driven in miles",
+      "Antilock": "presence of antilock braking system",
+      "DrivingSkill": "technical vehicle handling ability",
+      "SeniorTrain": "completion of advanced driver safety course",
+      "ThisCarCost": "repair or replacement cost for insured vehicle",
+      "Theft": "occurrence of vehicle theft incident",
+      "CarValue": "appraised market value of vehicle",
+      "HomeBase": "neighborhood residential area risk tier",
+      "AntiTheft": "installed alarm or immobilizer device",
+      "PropCost": "total property damage payout cost",
+      "OtherCarCost": "repair cost for third-party vehicle",
+      "OtherCar": "involvement of a second vehicle in collision",
+      "MedCost": "medical treatment expense for driver injuries",
+      "Cushioning": "interior cabin passive impact protection",
+      "Airbag": "presence of front impact airbags",
+      "ILiCost": "bodily injury liability payout to third parties",
+      "DrivHist": "prior traffic violations and claims record"
+    }
+  }
+}

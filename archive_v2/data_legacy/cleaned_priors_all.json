@@ -1,0 +1,403 @@
+{
+  "child": {
+    "Age": [
+      "BirthAsphyxia",
+      "Disease"
+    ],
+    "ChestXray": [
+      "LungFlow",
+      "LungParench"
+    ],
+    "Grunting": [
+      "ChestXray",
+      "HypoxiaInO2",
+      "LungParench"
+    ],
+    "HypDistrib": [
+      "CardiacMixing",
+      "DuctFlow",
+      "LungFlow",
+      "LungParench"
+    ],
+    "HypoxiaInO2": [
+      "CardiacMixing",
+      "HypDistrib",
+      "LungFlow",
+      "LungParench"
+    ],
+    "LowerBodyO2": [
+      "CardiacMixing",
+      "DuctFlow",
+      "HypDistrib",
+      "HypoxiaInO2",
+      "LungFlow",
+      "LungParench"
+    ]
+  },
+  "alarm": {
+    "BP": [
+      "CO",
+      "CVP",
+      "TPR"
+    ],
+    "CATECHOL": [
+      "BP",
+      "HR",
+      "SAO2",
+      "TPR"
+    ],
+    "CO": [
+      "HR",
+      "STROKEVOLUME"
+    ],
+    "EXPCO2": [
+      "ARTCO2",
+      "VENTALV"
+    ],
+    "HRBP": [
+      "HR",
+      "PRESS"
+    ],
+    "HREKG": [
+      "CATECHOL",
+      "ERRCAUTER",
+      "HR",
+      "SAO2"
+    ],
+    "HRSAT": [
+      "HR",
+      "SAO2"
+    ],
+    "LVEDVOLUME": [
+      "HYPOVOLEMIA",
+      "LVFAILURE"
+    ],
+    "MINVOL": [
+      "VENTLUNG",
+      "VENTMACH"
+    ],
+    "PRESS": [
+      "BP",
+      "HRBP"
+    ],
+    "PVSAT": [
+      "SAO2",
+      "SHUNT"
+    ],
+    "SAO2": [
+      "PVSAT",
+      "SHUNT"
+    ],
+    "SHUNT": [
+      "INTUBATION",
+      "PRESS"
+    ],
+    "STROKEVOLUME": [
+      "CATECHOL",
+      "LVEDVOLUME",
+      "TPR"
+    ],
+    "VENTALV": [
+      "INTUBATION",
+      "VENTLUNG"
+    ],
+    "VENTLUNG": [
+      "KINKEDTUBE",
+      "VENTTUBE"
+    ],
+    "VENTTUBE": [
+      "DISCONNECT",
+      "KINKEDTUBE"
+    ]
+  },
+  "insurance": {
+    "Accident": [
+      "AntiTheft",
+      "Antilock",
+      "DrivQuality",
+      "DrivingSkill",
+      "Mileage",
+      "RiskAversion",
+      "RuggedAuto",
+      "VehicleYear"
+    ],
+    "Airbag": [
+      "Cushioning",
+      "MakeModel",
+      "RuggedAuto",
+      "VehicleYear"
+    ],
+    "AntiTheft": [
+      "CarValue",
+      "SocioEcon"
+    ],
+    "Antilock": [
+      "CarValue",
+      "MakeModel",
+      "RuggedAuto",
+      "VehicleYear"
+    ],
+    "CarValue": [
+      "MakeModel",
+      "SocioEcon",
+      "VehicleYear"
+    ],
+    "Cushioning": [
+      "CarValue",
+      "MakeModel",
+      "RuggedAuto",
+      "VehicleYear"
+    ],
+    "DrivHist": [
+      "Age",
+      "DrivingSkill",
+      "RiskAversion",
+      "SeniorTrain"
+    ],
+    "DrivQuality": [
+      "DrivingSkill",
+      "RiskAversion"
+    ],
+    "DrivingSkill": [
+      "Age",
+      "DrivQuality",
+      "SeniorTrain"
+    ],
+    "GoodStudent": [
+      "Age",
+      "SocioEcon"
+    ],
+    "HomeBase": [
+      "RiskAversion",
+      "SocioEcon"
+    ],
+    "MakeModel": [
+      "CarValue",
+      "RuggedAuto",
+      "ThisCarCost",
+      "VehicleYear"
+    ],
+    "MedCost": [
+      "Accident",
+      "Age",
+      "Cushioning",
+      "RuggedAuto"
+    ],
+    "OtherCarCost": [
+      "Accident",
+      "OtherCar",
+      "RuggedAuto"
+    ],
+    "PropCost": [
+      "Accident",
+      "OtherCarCost",
+      "ThisCarDam"
+    ],
+    "RiskAversion": [
+      "Age",
+      "DrivQuality",
+      "DrivingSkill",
+      "HomeBase",
+      "MakeModel",
+      "SeniorTrain",
+      "SocioEcon",
+      "VehicleYear"
+    ],
+    "RuggedAuto": [
+      "MakeModel",
+      "VehicleYear"
+    ],
+    "SeniorTrain": [
+      "Age",
+      "DrivingSkill",
+      "RiskAversion"
+    ],
+    "Theft": [
+      "AntiTheft",
+      "CarValue",
+      "HomeBase",
+      "MakeModel",
+      "SocioEcon"
+    ],
+    "ThisCarCost": [
+      "CarValue",
+      "MakeModel",
+      "RuggedAuto",
+      "ThisCarDam",
+      "VehicleYear"
+    ],
+    "ThisCarDam": [
+      "Accident",
+      "RuggedAuto",
+      "ThisCarCost"
+    ],
+    "VehicleYear": [
+      "Airbag",
+      "AntiTheft",
+      "Antilock",
+      "CarValue",
+      "Cushioning",
+      "MakeModel",
+      "RuggedAuto",
+      "ThisCarCost"
+    ]
+  },
+  "obfuscated_child": {
+    "Age": [
+      "Disease",
+      "LungParench",
+      "Sick"
+    ],
+    "ChestXray": [
+      "Disease",
+      "LVH",
+      "LungParench"
+    ],
+    "Grunting": [
+      "GruntingReport",
+      "Sick"
+    ],
+    "HypDistrib": [
+      "CO2",
+      "DuctFlow",
+      "LungFlow"
+    ],
+    "HypoxiaInO2": [
+      "CO2",
+      "CardiacMixing",
+      "DuctFlow",
+      "LungFlow",
+      "LungParench"
+    ],
+    "LowerBodyO2": [
+      "DuctFlow",
+      "HypDistrib"
+    ]
+  },
+  "sepsis_aki": {
+    "DialysisNeed": [
+      "FluidOverload",
+      "Oliguria",
+      "PulmonaryEdema",
+      "SerumCreatinine"
+    ],
+    "FluidOverload": [
+      "CapillaryLeak",
+      "IntravascDepletion",
+      "Oliguria",
+      "RenalHypoperfusion"
+    ],
+    "MeanArterialPress": [
+      "IntravascDepletion",
+      "VasopressorDose"
+    ],
+    "Oliguria": [
+      "IntravascDepletion",
+      "MeanArterialPress",
+      "RenalHypoperfusion",
+      "TubularInjury",
+      "VasopressorDose"
+    ],
+    "PulmonaryEdema": [
+      "CapillaryLeak",
+      "FluidOverload"
+    ],
+    "RenalHypoperfusion": [
+      "IntravascDepletion",
+      "MeanArterialPress",
+      "VasopressorDose"
+    ]
+  },
+  "sme_credit": {
+    "CreditUtilRate": [
+      "CollateralVal",
+      "LoanDefault",
+      "OperatingCashflow",
+      "PayrollDelay",
+      "ReceivableDelay",
+      "RevenueDrop",
+      "ShortTermDebt",
+      "TaxArrears"
+    ],
+    "ExternalLawsuit": [
+      "CreditUtilRate",
+      "InternalControl",
+      "LoanDefault",
+      "OperatingCashflow",
+      "PayrollDelay",
+      "ReceivableDelay",
+      "ShortTermDebt",
+      "TaxArrears"
+    ],
+    "LoanDefault": [
+      "CollateralVal",
+      "CreditUtilRate",
+      "LossGivenDefault",
+      "OperatingCashflow",
+      "PayrollDelay",
+      "ShortTermDebt",
+      "TaxArrears"
+    ],
+    "LossGivenDefault": [
+      "CollateralVal",
+      "LoanDefault"
+    ],
+    "OperatingCashflow": [
+      "CustomerConc",
+      "MacroDownturn",
+      "PayrollDelay",
+      "ReceivableDelay",
+      "RevenueDrop",
+      "SectorVolatility",
+      "ShortTermDebt",
+      "TaxArrears"
+    ],
+    "ReceivableDelay": [
+      "CollateralVal",
+      "CreditUtilRate",
+      "CustomerConc",
+      "LoanDefault",
+      "MacroDownturn",
+      "OperatingCashflow",
+      "RevenueDrop",
+      "SectorVolatility"
+    ]
+  },
+  "real_public": {
+    "diabetes_progression": [
+      "bmi",
+      "bp",
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ],
+    "wine_cultivar": [
+      "alcohol",
+      "color_intensity",
+      "flavanoids",
+      "hue",
+      "od280_od315_of_diluted_wines",
+      "proline"
+    ],
+    "breast_cancer": [
+      "mean_area",
+      "mean_compactness",
+      "mean_concave_points",
+      "mean_concavity",
+      "mean_perimeter",
+      "mean_radius"
+    ],
+    "uci_heart_chd": [
+      "age",
+      "ca",
+      "chol",
+      "fbs",
+      "sex",
+      "thal",
+      "trestbps"
+    ]
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "sepsis_aki": {
+    "parents": {
+      "Elderly": [],
+      "ChronicKidneyDis": [
+        "Elderly"
+      ],
+      "InfectionSeverity": [],
+      "SystemicInflamm": [
+        "InfectionSeverity"
+      ],
+      "CapillaryLeak": [
+        "SystemicInflamm"
+      ],
+      "IntravascDepletion": [
+        "CapillaryLeak"
+      ],
+      "MeanArterialPress": [
+        "IntravascDepletion",
+        "SystemicInflamm",
+        "VasopressorDose"
+      ],
+      "VasopressorDose": [
+        "SystemicInflamm",
+        "IntravascDepletion"
+      ],
+      "NephrotoxicAbx": [
+        "InfectionSeverity"
+      ],
+      "RenalHypoperfusion": [
+        "MeanArterialPress",
+        "ChronicKidneyDis"
+      ],
+      "TubularInjury": [
+        "RenalHypoperfusion",
+        "NephrotoxicAbx",
+        "SystemicInflamm"
+      ],
+      "FluidOverload": [
+        "CapillaryLeak",
+        "TubularInjury"
+      ],
+      "SerumCreatinine": [
+        "TubularInjury",
+        "ChronicKidneyDis"
+      ],
+      "Oliguria": [
+        "RenalHypoperfusion",
+        "TubularInjury"
+      ],
+      "PulmonaryEdema": [
+        "FluidOverload",
+        "CapillaryLeak"
+      ],
+      "DialysisNeed": [
+        "SerumCreatinine",
+        "Oliguria",
+        "FluidOverload"
+      ]
+    },
+    "descriptions": {
+      "Elderly": "patient age above 70 years",
+      "ChronicKidneyDis": "pre-existing baseline chronic renal insufficiency",
+      "InfectionSeverity": "virulence and microbial load of primary infection source",
+      "SystemicInflamm": "systemic pro-inflammatory cytokine storm intensity",
+      "CapillaryLeak": "vascular endothelial hyperpermeability and third-space fluid loss",
+      "IntravascDepletion": "effective arterial circulating blood volume deficit",
+      "MeanArterialPress": "systemic mean arterial perfusion pressure",
+      "VasopressorDose": "norepinephrine infusion dosage administered",
+      "NephrotoxicAbx": "exposure to nephrotoxic aminoglycoside or vancomycin antibiotics",
+      "RenalHypoperfusion": "reduced renal cortical and medullary blood flow",
+      "TubularInjury": "acute ischemic and toxic necrosis of renal tubular epithelium",
+      "FluidOverload": "cumulative positive fluid balance and interstitial edema",
+      "SerumCreatinine": "elevated serum creatinine concentration",
+      "Oliguria": "hourly urine output below 0.5 mL/kg/h",
+      "PulmonaryEdema": "alveolar fluid accumulation impairing gas exchange",
+      "DialysisNeed": "clinical initiation of continuous renal replacement therapy"
+    }
+  },
+  "sme_credit": {
+    "parents": {
+      "MacroDownturn": [],
+      "SectorVolatility": [
+        "MacroDownturn"
+      ],
+      "FounderExp": [],
+      "InternalControl": [
+        "FounderExp"
+      ],
+      "RevenueDrop": [
+        "MacroDownturn",
+        "SectorVolatility"
+      ],
+      "ReceivableDelay": [
+        "MacroDownturn",
+        "CustomerConc"
+      ],
+      "CustomerConc": [],
+      "OperatingCashflow": [
+        "RevenueDrop",
+        "ReceivableDelay",
+        "InternalControl"
+      ],
+      "ShortTermDebt": [
+        "InternalControl",
+        "OperatingCashflow"
+      ],
+      "CollateralVal": [
+        "MacroDownturn"
+      ],
+      "TaxArrears": [
+        "OperatingCashflow",
+        "InternalControl"
+      ],
+      "PayrollDelay": [
+        "OperatingCashflow"
+      ],
+      "CreditUtilRate": [
+        "ShortTermDebt",
+        "OperatingCashflow"
+      ],
+      "ExternalLawsuit": [
+        "ReceivableDelay",
+        "ShortTermDebt"
+      ],
+      "LoanDefault": [
+        "OperatingCashflow",
+        "ShortTermDebt",
+        "CollateralVal"
+      ],
+      "LossGivenDefault": [
+        "LoanDefault",
+        "CollateralVal"
+      ]
+    },
+    "descriptions": {
+      "MacroDownturn": "regional macroeconomic contraction index",
+      "SectorVolatility": "demand volatility in the borrower's industry sector",
+      "FounderExp": "years of industry management experience of the company founder",
+      "InternalControl": "quality of corporate financial governance and internal controls",
+      "RevenueDrop": "year-over-year decline in operating sales revenue",
+      "ReceivableDelay": "lengthening of accounts receivable collection days",
+      "CustomerConc": "share of revenue tied to top three downstream buyers",
+      "OperatingCashflow": "net operating cash inflow stability",
+      "ShortTermDebt": "ratio of short-term maturing debt to working capital",
+      "CollateralVal": "market liquidation value of pledged real-estate collateral",
+      "TaxArrears": "late or unpaid corporate value-added tax filings",
+      "PayrollDelay": "delayed monthly wage disbursement to employees",
+      "CreditUtilRate": "utilization percentage of revolving bank credit lines",
+      "ExternalLawsuit": "commercial litigation filed by suppliers or creditors",
+      "LoanDefault": "90-day past-due default on principal or interest",
+      "LossGivenDefault": "actual net financial loss incurred by the lender after recovery"
+    }
+  },
+  "obfuscated_child_mapping": {
+    "BirthAsphyxia": {
+      "code": "V17",
+      "paraphrased_desc": "perinatal oxygen deprivation during delivery"
+    },
+    "Disease": {
+      "code": "V04",
+      "paraphrased_desc": "specific structural congenital cardiac malformation category"
+    },
+    "Age": {
+      "code": "V12",
+      "paraphrased_desc": "postnatal chronological age when clinical presentation occurs"
+    },
+    "LVH": {
+      "code": "V09",
+      "paraphrased_desc": "myocardial wall thickening of the left pumping chamber"
+    },
+    "DuctFlow": {
+      "code": "V15",
+      "paraphrased_desc": "shunt blood stream direction across the arterial ductus channel"
+    },
+    "CardiacMixing": {
+      "code": "V02",
+      "paraphrased_desc": "intracardiac blending of systemic venous and oxygenated pulmonary blood"
+    },
+    "LungParench": {
+      "code": "V19",
+      "paraphrased_desc": "intrinsic alveolar-interstitial pulmonary tissue pathology"
+    },
+    "LungFlow": {
+      "code": "V06",
+      "paraphrased_desc": "volume of blood perfusing the pulmonary vascular bed"
+    },
+    "Sick": {
+      "code": "V20",
+      "paraphrased_desc": "general systemic neonatal distress and clinical illness state"
+    },
+    "HypDistrib": {
+      "code": "V08",
+      "paraphrased_desc": "spatial inequality of tissue oxygenation between upper and lower extremities"
+    },
+    "HypoxiaInO2": {
+      "code": "V14",
+      "paraphrased_desc": "persistent systemic arterial hypoxemia under supplemental oxygen inhalation"
+    },
+    "CO2": {
+      "code": "V01",
+      "paraphrased_desc": "arterial partial pressure of dissolved carbon dioxide"
+    },
+    "ChestXray": {
+      "code": "V11",
+      "paraphrased_desc": "true underlying cardiothoracic silhouette and lung field appearance"
+    },
+    "Grunting": {
+      "code": "V05",
+      "paraphrased_desc": "audible expiratory effort against a partially closed glottis"
+    },
+    "LVHreport": {
+      "code": "V18",
+      "paraphrased_desc": "documented electrocardiographic readout regarding left chamber hypertrophy"
+    },
+    "LowerBodyO2": {
+      "code": "V10",
+      "paraphrased_desc": "transcutaneous oxygen saturation reading at the lower limb"
+    },
+    "RUQO2": {
+      "code": "V03",
+      "paraphrased_desc": "transcutaneous oxygen saturation reading at the right upper abdomen"
+    },
+    "CO2Report": {
+      "code": "V16",
+      "paraphrased_desc": "laboratory chart entry of blood gas carbon dioxide"
+    },
+    "XrayReport": {
+      "code": "V13",
+      "paraphrased_desc": "radiologist written interpretation of the thoracic film"
+    },
+    "GruntingReport": {
+      "code": "V07",
+      "paraphrased_desc": "nursing chart note of expiratory vocalization"
+    }
+  }
+}

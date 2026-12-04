@@ -1,0 +1,789 @@
+{
+  "child": {
+    "Age": [],
+    "ChestXray": [
+      "Disease",
+      "LungParench",
+      "XrayReport"
+    ],
+    "Grunting": [
+      "Disease",
+      "GruntingReport",
+      "Sick"
+    ],
+    "HypDistrib": [
+      "CardiacMixing",
+      "DuctFlow",
+      "LowerBodyO2",
+      "LungFlow",
+      "RUQO2"
+    ],
+    "HypoxiaInO2": [
+      "CardiacMixing",
+      "Disease",
+      "DuctFlow",
+      "HypDistrib",
+      "LowerBodyO2",
+      "LungFlow",
+      "LungParench",
+      "RUQO2",
+      "Sick"
+    ],
+    "LowerBodyO2": [
+      "Age",
+      "CardiacMixing",
+      "Disease",
+      "DuctFlow",
+      "HypDistrib",
+      "HypoxiaInO2",
+      "LungFlow",
+      "LungParench",
+      "RUQO2",
+      "Sick"
+    ]
+  },
+  "alarm": {
+    "BP": [
+      "CO",
+      "CVP",
+      "HRBP",
+      "HREKG",
+      "HRSAT",
+      "TPR"
+    ],
+    "CATECHOL": [
+      "BP",
+      "HR",
+      "HYPOVOLEMIA",
+      "INSUFFANESTH",
+      "LVFAILURE",
+      "TPR"
+    ],
+    "CO": [
+      "BP",
+      "CVP",
+      "ERRCAUTER",
+      "ERRLOWOUTPUT",
+      "EXPCO2",
+      "HR",
+      "HRBP",
+      "HREKG",
+      "HRSAT",
+      "MINVOL",
+      "PAP",
+      "PCWP",
+      "PVSAT",
+      "SAO2",
+      "STROKEVOLUME",
+      "TPR"
+    ],
+    "EXPCO2": [
+      "ARTCO2",
+      "MINVOL",
+      "PVSAT",
+      "SAO2",
+      "VENTALV"
+    ],
+    "HRBP": [
+      "CATECHOL",
+      "ERRCAUTER",
+      "ERRLOWOUTPUT",
+      "HR",
+      "HREKG",
+      "HRSAT"
+    ],
+    "HREKG": [
+      "HR",
+      "HRBP",
+      "HRSAT"
+    ],
+    "HRSAT": [
+      "ERRLOWOUTPUT",
+      "HR",
+      "HRBP",
+      "HREKG"
+    ],
+    "LVEDVOLUME": [
+      "CVP",
+      "HYPOVOLEMIA",
+      "LVFAILURE",
+      "PCWP",
+      "STROKEVOLUME"
+    ],
+    "MINVOL": [
+      "EXPCO2",
+      "MINVOLSET",
+      "VENTLUNG"
+    ],
+    "PRESS": [
+      "INTUBATION",
+      "KINKEDTUBE",
+      "MINVOL",
+      "VENTLUNG",
+      "VENTTUBE"
+    ],
+    "PVSAT": [
+      "SAO2",
+      "SHUNT",
+      "VENTALV"
+    ],
+    "SAO2": [
+      "PVSAT",
+      "SHUNT",
+      "VENTALV"
+    ],
+    "SHUNT": [
+      "ANAPHYLAXIS",
+      "INTUBATION",
+      "KINKEDTUBE",
+      "PULMEMBOLUS",
+      "PVSAT",
+      "SAO2",
+      "VENTLUNG"
+    ],
+    "STROKEVOLUME": [
+      "BP",
+      "CO",
+      "CVP",
+      "HR",
+      "LVEDVOLUME",
+      "LVFAILURE",
+      "PAP",
+      "PCWP",
+      "TPR"
+    ],
+    "VENTALV": [
+      "EXPCO2",
+      "INTUBATION",
+      "KINKEDTUBE",
+      "MINVOL",
+      "PVSAT",
+      "SAO2",
+      "VENTLUNG"
+    ],
+    "VENTLUNG": [
+      "EXPCO2",
+      "INTUBATION",
+      "KINKEDTUBE",
+      "MINVOL",
+      "PVSAT",
+      "SAO2",
+      "VENTTUBE"
+    ],
+    "VENTTUBE": [
+      "INTUBATION",
+      "KINKEDTUBE",
+      "MINVOL",
+      "PRESS",
+      "VENTLUNG"
+    ]
+  },
+  "insurance": {
+    "Accident": [
+      "DrivHist",
+      "DrivQuality",
+      "ILiCost",
+      "MedCost",
+      "OtherCar",
+      "OtherCarCost",
+      "PropCost",
+      "RiskAversion",
+      "ThisCarDam"
+    ],
+    "Airbag": [
+      "Cushioning",
+      "MakeModel",
+      "MedCost",
+      "RuggedAuto",
+      "ThisCarDam",
+      "VehicleYear"
+    ],
+    "AntiTheft": [
+      "CarValue",
+      "MakeModel",
+      "RuggedAuto",
+      "SocioEcon",
+      "Theft",
+      "VehicleYear"
+    ],
+    "Antilock": [
+      "Accident",
+      "CarValue",
+      "DrivQuality",
+      "DrivingSkill",
+      "ILiCost",
+      "MakeModel",
+      "MedCost",
+      "OtherCarCost",
+      "PropCost",
+      "RuggedAuto",
+      "ThisCarDam",
+      "VehicleYear"
+    ],
+    "CarValue": [
+      "MakeModel",
+      "Mileage",
+      "OtherCarCost",
+      "PropCost",
+      "RuggedAuto",
+      "ThisCarCost",
+      "ThisCarDam",
+      "VehicleYear"
+    ],
+    "Cushioning": [
+      "MakeModel",
+      "MedCost",
+      "RuggedAuto",
+      "ThisCarDam"
+    ],
+    "DrivHist": [
+      "Accident",
+      "Age",
+      "DrivQuality",
+      "ILiCost",
+      "MedCost",
+      "OtherCarCost",
+      "PropCost",
+      "RiskAversion",
+      "SeniorTrain",
+      "ThisCarCost",
+      "ThisCarDam"
+    ],
+    "DrivQuality": [
+      "Accident",
+      "Age",
+      "DrivHist",
+      "DrivingSkill",
+      "RiskAversion",
+      "SeniorTrain"
+    ],
+    "DrivingSkill": [
+      "Accident",
+      "Age",
+      "DrivHist",
+      "DrivQuality",
+      "RiskAversion",
+      "SeniorTrain"
+    ],
+    "GoodStudent": [
+      "Age",
+      "DrivHist",
+      "DrivQuality",
+      "RiskAversion",
+      "SocioEcon"
+    ],
+    "HomeBase": [
+      "CarValue",
+      "RiskAversion",
+      "SocioEcon",
+      "Theft"
+    ],
+    "MakeModel": [
+      "Airbag",
+      "Antilock",
+      "CarValue",
+      "Cushioning",
+      "OtherCar",
+      "OtherCarCost",
+      "PropCost",
+      "RuggedAuto",
+      "Theft",
+      "ThisCarCost",
+      "ThisCarDam"
+    ],
+    "MedCost": [
+      "Accident",
+      "Age",
+      "Airbag",
+      "Cushioning",
+      "DrivQuality",
+      "DrivingSkill",
+      "OtherCar",
+      "RuggedAuto",
+      "ThisCarDam"
+    ],
+    "OtherCarCost": [
+      "Accident",
+      "OtherCar",
+      "PropCost",
+      "ThisCarCost",
+      "ThisCarDam"
+    ],
+    "PropCost": [
+      "Airbag",
+      "Antilock",
+      "CarValue",
+      "Cushioning",
+      "MakeModel",
+      "OtherCar",
+      "OtherCarCost",
+      "RuggedAuto",
+      "ThisCarCost",
+      "ThisCarDam",
+      "VehicleYear"
+    ],
+    "RiskAversion": [
+      "Accident",
+      "Airbag",
+      "AntiTheft",
+      "Antilock",
+      "CarValue",
+      "Cushioning",
+      "DrivHist",
+      "DrivQuality",
+      "GoodStudent",
+      "HomeBase",
+      "MakeModel",
+      "Mileage",
+      "RuggedAuto",
+      "SeniorTrain",
+      "SocioEcon",
+      "Theft",
+      "VehicleYear"
+    ],
+    "RuggedAuto": [
+      "Cushioning",
+      "MakeModel",
+      "MedCost",
+      "ThisCarDam",
+      "VehicleYear"
+    ],
+    "SeniorTrain": [
+      "Age",
+      "DrivQuality",
+      "DrivingSkill",
+      "RiskAversion",
+      "SocioEcon"
+    ],
+    "Theft": [
+      "AntiTheft",
+      "CarValue",
+      "HomeBase",
+      "MakeModel",
+      "OtherCar",
+      "RiskAversion",
+      "SocioEcon",
+      "ThisCarCost",
+      "VehicleYear"
+    ],
+    "ThisCarCost": [
+      "CarValue",
+      "MakeModel",
+      "OtherCarCost",
+      "PropCost",
+      "RuggedAuto",
+      "ThisCarDam",
+      "VehicleYear"
+    ],
+    "ThisCarDam": [
+      "Accident",
+      "CarValue",
+      "Cushioning",
+      "MakeModel",
+      "OtherCar",
+      "RuggedAuto",
+      "ThisCarCost",
+      "VehicleYear"
+    ],
+    "VehicleYear": [
+      "Airbag",
+      "Antilock",
+      "CarValue",
+      "Cushioning",
+      "MakeModel",
+      "PropCost",
+      "RuggedAuto",
+      "ThisCarCost",
+      "ThisCarDam"
+    ]
+  },
+  "obfuscated_child_v3": {
+    "Age": [
+      "BirthAsphyxia",
+      "Disease"
+    ],
+    "ChestXray": [
+      "Disease",
+      "LungParench",
+      "XrayReport"
+    ],
+    "Grunting": [
+      "GruntingReport",
+      "LungParench"
+    ],
+    "HypDistrib": [
+      "DuctFlow",
+      "LowerBodyO2",
+      "RUQO2"
+    ],
+    "HypoxiaInO2": [
+      "HypDistrib",
+      "LowerBodyO2",
+      "RUQO2"
+    ],
+    "LowerBodyO2": [
+      "Age",
+      "BirthAsphyxia",
+      "HypDistrib",
+      "LungParench"
+    ]
+  },
+  "sepsis_aki_18": {
+    "CapillaryLeak": [
+      "FluidOverload",
+      "InfectionLoad",
+      "IntravascDepletion",
+      "Oliguria",
+      "PulmonaryEdema",
+      "SystemicInflamm"
+    ],
+    "ChronicKidneyDis": [
+      "DiabetesMellitus",
+      "DialysisNeed",
+      "Elderly",
+      "MeanArterialPress",
+      "NephrotoxicAbx",
+      "SerumCreatinine"
+    ],
+    "DialysisNeed": [
+      "ChronicKidneyDis",
+      "FluidOverload",
+      "Hyperkalemia",
+      "Oliguria",
+      "PulmonaryEdema",
+      "SerumCreatinine",
+      "TubularInjury"
+    ],
+    "FluidOverload": [
+      "CapillaryLeak",
+      "ChronicKidneyDis",
+      "DialysisNeed",
+      "Elderly",
+      "Hyperkalemia",
+      "IntravascDepletion",
+      "MeanArterialPress",
+      "Oliguria",
+      "PulmonaryEdema",
+      "RenalHypoperfusion",
+      "SerumCreatinine",
+      "SystemicInflamm",
+      "VasopressorDose"
+    ],
+    "Hyperkalemia": [
+      "ChronicKidneyDis",
+      "DialysisNeed",
+      "Oliguria",
+      "SerumCreatinine",
+      "TubularInjury"
+    ],
+    "IntravascDepletion": [
+      "CapillaryLeak",
+      "DialysisNeed",
+      "FluidOverload",
+      "MeanArterialPress",
+      "Oliguria",
+      "RenalHypoperfusion",
+      "VasopressorDose"
+    ],
+    "MeanArterialPress": [
+      "IntravascDepletion",
+      "RenalHypoperfusion",
+      "VasopressorDose"
+    ],
+    "Oliguria": [
+      "FluidOverload",
+      "Hyperkalemia",
+      "IntravascDepletion",
+      "MeanArterialPress",
+      "RenalHypoperfusion",
+      "SerumCreatinine",
+      "TubularInjury"
+    ],
+    "PulmonaryEdema": [
+      "CapillaryLeak",
+      "FluidOverload",
+      "IntravascDepletion",
+      "MeanArterialPress",
+      "Oliguria",
+      "RenalHypoperfusion",
+      "SystemicInflamm"
+    ],
+    "RenalHypoperfusion": [
+      "CapillaryLeak",
+      "IntravascDepletion",
+      "MeanArterialPress",
+      "Oliguria",
+      "SerumCreatinine",
+      "TubularInjury"
+    ],
+    "SerumCreatinine": [
+      "ChronicKidneyDis",
+      "DialysisNeed",
+      "RenalHypoperfusion",
+      "TubularInjury"
+    ],
+    "SystemicInflamm": [
+      "CapillaryLeak",
+      "ChronicKidneyDis",
+      "DiabetesMellitus",
+      "DialysisNeed",
+      "Elderly",
+      "FluidOverload",
+      "Hyperkalemia",
+      "InfectionLoad",
+      "IntravascDepletion",
+      "MeanArterialPress",
+      "NephrotoxicAbx",
+      "Oliguria",
+      "PulmonaryEdema",
+      "RenalHypoperfusion",
+      "SerumCreatinine",
+      "TubularInjury",
+      "VasopressorDose"
+    ],
+    "TubularInjury": [
+      "NephrotoxicAbx",
+      "Oliguria",
+      "RenalHypoperfusion",
+      "SerumCreatinine",
+      "SystemicInflamm"
+    ],
+    "VasopressorDose": [
+      "CapillaryLeak",
+      "FluidOverload",
+      "IntravascDepletion",
+      "MeanArterialPress",
+      "RenalHypoperfusion",
+      "SystemicInflamm"
+    ]
+  },
+  "sme_credit_18": {
+    "CollateralVal": [
+      "LoanDefault",
+      "LossGivenDefault"
+    ],
+    "CreditUtilRate": [
+      "FinancingCost",
+      "LoanDefault",
+      "OperatingCashflow",
+      "ShortTermDebt"
+    ],
+    "ExternalLawsuit": [
+      "CreditUtilRate",
+      "LoanDefault",
+      "OperatingCashflow",
+      "PayrollDelay",
+      "TaxArrears"
+    ],
+    "FinancingCost": [
+      "CollateralVal",
+      "CreditUtilRate",
+      "CustomerConc",
+      "ExternalLawsuit",
+      "FounderExp",
+      "InterestRateHike",
+      "InternalControl",
+      "LoanDefault",
+      "MacroDownturn",
+      "OperatingCashflow",
+      "PayrollDelay",
+      "ReceivableDelay",
+      "RevenueDrop",
+      "SectorVolatility",
+      "ShortTermDebt",
+      "TaxArrears"
+    ],
+    "LoanDefault": [
+      "CreditUtilRate",
+      "ExternalLawsuit",
+      "FinancingCost",
+      "InterestRateHike",
+      "InternalControl",
+      "LossGivenDefault",
+      "MacroDownturn",
+      "OperatingCashflow",
+      "PayrollDelay",
+      "ReceivableDelay",
+      "RevenueDrop",
+      "ShortTermDebt",
+      "TaxArrears"
+    ],
+    "LossGivenDefault": [
+      "CollateralVal",
+      "LoanDefault"
+    ],
+    "OperatingCashflow": [
+      "LoanDefault",
+      "PayrollDelay",
+      "ReceivableDelay",
+      "RevenueDrop",
+      "ShortTermDebt",
+      "TaxArrears"
+    ],
+    "PayrollDelay": [
+      "LoanDefault",
+      "OperatingCashflow",
+      "TaxArrears"
+    ],
+    "ReceivableDelay": [
+      "CreditUtilRate",
+      "CustomerConc",
+      "LoanDefault",
+      "OperatingCashflow",
+      "PayrollDelay",
+      "RevenueDrop"
+    ],
+    "RevenueDrop": [
+      "CustomerConc",
+      "LoanDefault",
+      "MacroDownturn",
+      "OperatingCashflow",
+      "PayrollDelay",
+      "ReceivableDelay",
+      "SectorVolatility",
+      "TaxArrears"
+    ],
+    "ShortTermDebt": [
+      "CreditUtilRate",
+      "FinancingCost",
+      "InterestRateHike",
+      "LoanDefault",
+      "MacroDownturn",
+      "OperatingCashflow"
+    ],
+    "TaxArrears": [
+      "InternalControl",
+      "LoanDefault",
+      "OperatingCashflow",
+      "PayrollDelay",
+      "RevenueDrop",
+      "ShortTermDebt"
+    ]
+  },
+  "smartgrid_fault_18": {
+    "BackupGenStart": [
+      "FeederOutage",
+      "RelayTrip"
+    ],
+    "EquipmentDamage": [
+      "FeederOutage",
+      "InsulationWear",
+      "PartialDischarge",
+      "RelayTrip",
+      "RepairDuration",
+      "ShortCircuit",
+      "TransformerHeat"
+    ],
+    "FeederOutage": [
+      "RelayTrip",
+      "RepairDuration",
+      "ShortCircuit",
+      "TreeContact"
+    ],
+    "HarmonicDistort": [
+      "EquipmentDamage",
+      "LineLoading",
+      "PartialDischarge",
+      "TransformerHeat",
+      "VoltageSag"
+    ],
+    "InsulationWear": [
+      "AmbientTemp",
+      "EquipAge",
+      "EquipmentDamage",
+      "HarmonicDistort",
+      "LineLoading",
+      "PartialDischarge",
+      "ShortCircuit",
+      "TransformerHeat",
+      "VoltageSag"
+    ],
+    "LineLoading": [
+      "AmbientTemp",
+      "EquipAge",
+      "FeederOutage",
+      "PeakDemand",
+      "TransformerHeat"
+    ],
+    "PartialDischarge": [
+      "AmbientTemp",
+      "EquipmentDamage",
+      "HarmonicDistort",
+      "InsulationWear",
+      "RelayTrip",
+      "VoltageSag"
+    ],
+    "RelayTrip": [
+      "BackupGenStart",
+      "EquipmentDamage",
+      "FeederOutage",
+      "ShortCircuit"
+    ],
+    "RepairDuration": [
+      "EquipAge",
+      "EquipmentDamage",
+      "FeederOutage",
+      "MaintQuality",
+      "ShortCircuit",
+      "StormSeverity",
+      "TreeContact"
+    ],
+    "ShortCircuit": [
+      "EquipmentDamage",
+      "FeederOutage",
+      "InsulationWear",
+      "RelayTrip",
+      "TreeContact"
+    ],
+    "TransformerHeat": [
+      "AmbientTemp",
+      "EquipAge",
+      "EquipmentDamage",
+      "HarmonicDistort",
+      "InsulationWear",
+      "LineLoading",
+      "PartialDischarge"
+    ],
+    "TreeContact": [
+      "FeederOutage",
+      "ShortCircuit",
+      "StormSeverity"
+    ],
+    "VoltageSag": [
+      "EquipmentDamage",
+      "LineLoading",
+      "RelayTrip",
+      "ShortCircuit",
+      "TransformerHeat"
+    ]
+  },
+  "real_clinical": {
+    "uci_heart_chd": [
+      "age",
+      "ca",
+      "chol",
+      "cp",
+      "exang",
+      "fbs",
+      "oldpeak",
+      "restecg",
+      "sex",
+      "slope",
+      "thal",
+      "thalach",
+      "trestbps"
+    ],
+    "diabetes_progression": [
+      "age",
+      "bmi",
+      "bp",
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "sex"
+    ]
+  }
+}
